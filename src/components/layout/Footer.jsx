@@ -1,81 +1,87 @@
 import { Link } from "react-router";
 import {
-  FaFacebookF,
   FaInstagram,
-  FaTwitter,
+  FaTiktok,
+  FaXTwitter,
   FaEnvelope,
-  FaPhoneAlt,
-  FaMapMarkerAlt,
-} from "react-icons/fa";
+  FaPhone,
+  FaLocationDot,
+} from "react-icons/fa6";
 
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
+        {/* BRAND */}
         <div className="footer-brand">
           <Link to="/" className="footer-logo">
-            Napoleon<span>.</span>
+            Napoleon
           </Link>
 
           <p>
-            Your trusted destination to discover, explore, and enjoy your
-            favorite books.
+            Temukan bacaan, perluas wawasan, dan mulai petualangan baru bersama
+            buku pilihanmu.
           </p>
 
           <div className="footer-socials">
-            <a href="#" aria-label="Facebook">
-              <FaFacebookF />
-            </a>
             <a href="#" aria-label="Instagram">
               <FaInstagram />
             </a>
-            <a href="#" aria-label="Twitter">
-              <FaTwitter />
+
+            <a href="#" aria-label="TikTok">
+              <FaTiktok />
+            </a>
+
+            <a href="#" aria-label="X">
+              <FaXTwitter />
             </a>
           </div>
         </div>
 
+        {/* JELAJAHI */}
         <div className="footer-column">
-          <h4>Explore</h4>
-          <Link to="/">Home</Link>
-          <Link to="/books">All Books</Link>
-          <Link to="/categories">Categories</Link>
-          <Link to="/bundles">Book Bundles</Link>
-          <Link to="/best-sellers">Best Sellers</Link>
+          <h4>Jelajahi</h4>
+
+          <Link to="/">Beranda</Link>
+          <Link to="/books">Semua Buku</Link>
+          <Link to="/categories">Kategori</Link>
+          <Link to="/bundles">Paket Buku</Link>
+          <Link to="/best-sellers">Buku Terlaris</Link>
         </div>
 
+        {/* INFORMASI */}
         <div className="footer-column">
-          <h4>Customer Service</h4>
-          <Link to="/shipping-information">Shipping Information</Link>
-          <Link to="/payment-methods">Payment Methods</Link>
-          <Link to="/contact">Contact Us</Link>
-          <Link to="/about">About Us</Link>
+          <h4>Informasi</h4>
+
+          <Link to="/contact">Hubungi Kami</Link>
+          <Link to="/about">Tentang Kami</Link>
+          <Link to="/our-story">Cerita Kami</Link>
+          <Link to="/shipping-information">Informasi Pengiriman</Link>
+          <Link to="/payment-methods">Metode Pembayaran</Link>
         </div>
+
+        {/* KONTAK */}
 
         <div className="footer-column footer-contact">
-          <h4>Get in Touch</h4>
-
+          <h4>Hubungi Kami</h4>
           <p>
             <FaEnvelope />
-            support@napoleonbookstore.com
+            <span>support@napoleonbookstore.com</span>
           </p>
-
           <p>
-            <FaPhoneAlt />
-            08XX-XXXX-XXXX
+            <FaPhone />
+            <span>0812-3456-7890</span>
           </p>
-
           <p>
-            <FaMapMarkerAlt />
-            Indonesia
+            <FaLocationDot />
+            <span>Indonesia</span>
           </p>
         </div>
       </div>
 
+      {/* FOOTER BOTTOM */}
       <div className="footer-bottom">
-        <p>© 2026 Napoleon Book Store. All rights reserved.</p>
-
-        <p>Made for Book Lovers.</p>
+        <p>© 2026 Napoleon Book Store. Hak cipta dilindungi.</p>
       </div>
     </footer>
   );
