@@ -1,9 +1,10 @@
+import HeroSection from "../components/home/HeroSection";
+
 function Home() {
   return (
-    <div>
-      <h1>Napoleon Book Store</h1>
-      <p>Welcome to our bookstore!</p>
-    </div>
+    <main>
+      <HeroSection />
+    </main>
   );
 }
 
