@@ -16,7 +16,7 @@ function BestSellerSection() {
             <p>Temukan buku-buku yang paling disukai oleh para pembaca.</p>
           </div>
 
-          <Link to="/best-sellers" className="bestseller-view-all">
+          <Link to="/new-arrivals" className="new-arrival-view-all">
             Lihat Semua <span aria-hidden="true">→</span>
           </Link>
         </div>

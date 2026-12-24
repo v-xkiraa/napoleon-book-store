@@ -5,7 +5,7 @@ export const books = [
     title: "Laut Bercerita",
     author: "Leila S. Chudori",
     category: "fiction",
-    price: 95000,
+    price: 93500,
     originalPrice: 110000,
     rating: 4.9,
     totalReviews: 185,

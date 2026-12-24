@@ -6,7 +6,11 @@
   position: relative;
   overflow: hidden;
   padding: 60px 0 90px;
-  background: linear-gradient(135deg, #f7fafc 0%, #eef6ff 55%, #dceeff 100%);
+  background: linear-gradient(
+    135deg,
+    var(--background-color) 0%,
+    var(--primary-light) 100%
+  );
 }
 
 .hero-section > .container-xxl {
@@ -81,13 +85,13 @@
 }
 
 .hero-primary-btn {
-  color: #ffffff;
+  color: var(--surface-color);
   background-color: var(--primary-color);
   box-shadow: 0 5px 15px rgba(36, 99, 166, 0.2);
 }
 
 .hero-primary-btn:hover {
-  color: #ffffff;
+  color: var(--surface-color);
   background-color: var(--primary-hover);
   transform: translateY(-3px);
 }
@@ -99,26 +103,9 @@
 }
 
 .hero-secondary-btn:hover {
-  color: #ffffff;
+  color: var(--surface-color);
   background-color: var(--primary-color);
   transform: translateY(-3px);
-}
-
-/* HERO HIGHLIGHTS */
-
-.hero-highlights {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  color: var(--text-secondary);
-}
-
-.hero-highlight-item {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  font-size: 0.85rem;
-  font-weight: 500;
 }
 
 /* HERO HIGHLIGHTS */
@@ -159,6 +146,7 @@
   height: 24px;
   background-color: var(--border-color);
 }
+
 /* ========================================
    HERO VISUAL
 ======================================== */
@@ -195,9 +183,9 @@
 .hero-book {
   position: absolute;
   overflow: hidden;
-  border: 7px solid #ffffff;
+  border: 7px solid var(--surface-color);
   border-radius: 12px;
-  background-color: #ffffff;
+  background-color: var(--surface-color);
   box-shadow: 0 15px 35px rgba(31, 41, 55, 0.18);
 }
 
@@ -214,21 +202,21 @@
   height: 290px;
 }
 
-.hero-book-left {
+.hero-book-left,
+.hero-book-right {
   z-index: 1;
+  top: 50%;
   width: 155px;
   height: 215px;
+}
+
+.hero-book-left {
   left: 4%;
-  top: 50%;
   transform: translateY(-50%) rotate(-8deg);
 }
 
 .hero-book-right {
-  z-index: 1;
-  width: 155px;
-  height: 215px;
   right: 4%;
-  top: 50%;
   transform: translateY(-50%) rotate(8deg);
 }
 
@@ -335,225 +323,12 @@
 }
 
 /* ========================================
-   RESPONSIVE HERO
-======================================== */
-
-@media (max-width: 1199.98px) {
-  .hero-book-left {
-    left: 0;
-  }
-
-  .hero-book-right {
-    right: 0;
-  }
-
-  .hero-floating-card {
-    right: -5px;
-  }
-}
-
-@media (max-width: 991.98px) {
-  .hero-section {
-    padding: 60px 0 75px;
-  }
-
-  .hero-content {
-    margin: 0 auto;
-    text-align: center;
-  }
-
-  .hero-description {
-    margin-right: auto;
-    margin-left: auto;
-  }
-
-  .hero-actions {
-    justify-content: center;
-  }
-
-  .hero-highlights {
-    justify-content: center;
-  }
-
-  .hero-visual {
-    min-height: 440px;
-  }
-
-  .hero-book-left {
-    left: 10%;
-  }
-
-  .hero-book-right {
-    right: 10%;
-  }
-
-  .hero-floating-card {
-    right: 8%;
-  }
-
-  .hero-quality-badge {
-    left: 8%;
-  }
-}
-
-@media (max-width: 767.98px) {
-  .hero-section {
-    padding: 50px 0 65px;
-  }
-
-  .hero-content h1 {
-    font-size: 2.8rem;
-  }
-
-  .hero-description {
-    font-size: 0.95rem;
-  }
-
-  .hero-visual {
-    min-height: 390px;
-  }
-
-  .hero-circle-back {
-    width: 310px;
-    height: 310px;
-  }
-
-  .hero-circle-front {
-    width: 240px;
-    height: 240px;
-  }
-
-  .hero-book-main {
-    width: 170px;
-    height: 240px;
-  }
-
-  .hero-book-left,
-  .hero-book-right {
-    width: 120px;
-    height: 170px;
-  }
-
-  .hero-floating-card {
-    right: 3%;
-    bottom: 8%;
-  }
-
-  .hero-quality-badge {
-    bottom: 9%;
-    left: 3%;
-  }
-}
-
-@media (max-width: 575.98px) {
-  .hero-section {
-    padding: 40px 0 55px;
-  }
-
-  .hero-badge {
-    font-size: 0.7rem;
-    letter-spacing: 0.8px;
-  }
-
-  .hero-content h1 {
-    font-size: 2.25rem;
-  }
-
-  .hero-description {
-    font-size: 0.9rem;
-    line-height: 1.7;
-  }
-
-  .hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .hero-primary-btn,
-  .hero-secondary-btn {
-    width: 100%;
-  }
-
-  .hero-highlights {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .hero-highlight-divider {
-    display: none;
-  }
-
-  .hero-visual {
-    min-height: 330px;
-  }
-
-  .hero-circle-back {
-    width: 260px;
-    height: 260px;
-  }
-
-  .hero-circle-front {
-    width: 200px;
-    height: 200px;
-  }
-
-  .hero-book-main {
-    width: 135px;
-    height: 195px;
-  }
-
-  .hero-book-left,
-  .hero-book-right {
-    width: 95px;
-    height: 140px;
-  }
-
-  .hero-floating-card {
-    right: 0;
-    bottom: 3%;
-    gap: 8px;
-    padding: 9px 11px;
-  }
-
-  .hero-floating-icon {
-    width: 34px;
-    height: 34px;
-    font-size: 1rem;
-  }
-
-  .hero-floating-card strong {
-    font-size: 0.7rem;
-  }
-
-  .hero-floating-card span {
-    font-size: 0.65rem;
-  }
-
-  .hero-quality-badge {
-    bottom: 4%;
-    left: 0;
-    padding: 7px 9px;
-    font-size: 0.7rem;
-  }
-
-  .hero-decoration-star {
-    top: 8%;
-    right: 5%;
-  }
-
-  .hero-decoration-sparkle {
-    bottom: 12%;
-    left: 5%;
-  }
-}
-
-/* ========================================
    BENEFITS SECTION
 ======================================== */
 
 .benefits-section {
   position: relative;
-  padding: 70px 0;
+  padding: 60px 0;
   background-color: var(--background-color);
 }
 
@@ -622,26 +397,6 @@
   color: var(--text-secondary);
   font-size: 0.88rem;
   line-height: 1.7;
-}
-
-/* RESPONSIVE BENEFITS */
-
-@media (max-width: 575.98px) {
-  .benefits-section {
-    padding: 50px 0;
-  }
-
-  .benefits-heading {
-    margin-bottom: 30px;
-  }
-
-  .benefits-heading h2 {
-    font-size: 1.65rem;
-  }
-
-  .benefit-item {
-    padding: 24px 18px;
-  }
 }
 
 /* ========================================
@@ -771,41 +526,9 @@
   gap: 13px;
 }
 
-/* RESPONSIVE CATEGORY */
-
-@media (max-width: 767.98px) {
-  .category-section {
-    padding: 55px 0;
-  }
-
-  .category-heading {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 15px;
-  }
-
-  .category-heading h2 {
-    font-size: 1.7rem;
-  }
-}
-
-@media (max-width: 575.98px) {
-  .category-section {
-    padding: 45px 0;
-  }
-
-  .category-heading h2 {
-    font-size: 1.5rem;
-  }
-
-  .category-card {
-    padding: 22px 18px;
-  }
-}
-
-/* =========================
+/* ========================================
    BOOK CARD
-========================= */
+======================================== */
 
 .book-card {
   position: relative;
@@ -813,11 +536,11 @@
   flex-direction: column;
   height: 100%;
   overflow: hidden;
-  color: var(--text-color);
-  text-decoration: none;
-  background: var(--surface-color);
-  border: 1px solid #e8edf3;
+  border: 1px solid var(--border-color);
   border-radius: 16px;
+  color: var(--text-color);
+  background-color: var(--surface-color);
+  text-decoration: none;
   transition: all 0.3s ease;
 }
 
@@ -837,7 +560,11 @@
   height: 255px;
   padding: 25px;
   overflow: hidden;
-  background: linear-gradient(145deg, #f3f7fc, #eaf1f9);
+  background: linear-gradient(
+    145deg,
+    var(--background-color),
+    var(--primary-light)
+  );
 }
 
 .book-card-image::after {
@@ -846,10 +573,10 @@
   bottom: 12px;
   left: 15%;
   height: 12px;
-  content: "";
+  border-radius: 50%;
   background: rgba(31, 41, 55, 0.12);
   filter: blur(12px);
-  border-radius: 50%;
+  content: "";
 }
 
 .book-card-image img {
@@ -866,7 +593,7 @@
   transform: scale(1.05);
 }
 
-/* BADGES */
+/* BOOK BADGES */
 
 .book-card-badges {
   position: absolute;
@@ -881,21 +608,21 @@
 
 .book-badge {
   padding: 6px 10px;
+  border-radius: 6px;
   font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.3px;
-  border-radius: 6px;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 .bestseller-badge {
-  color: #fff;
-  background: var(--primary-color);
+  color: var(--surface-color);
+  background-color: var(--primary-color);
 }
 
 .new-badge {
   color: #80500e;
-  background: #ffe7bd;
+  background-color: #ffe7bd;
 }
 
 .book-discount {
@@ -904,11 +631,11 @@
   right: 14px;
   z-index: 2;
   padding: 6px 9px;
-  color: #fff;
+  border-radius: 6px;
+  color: var(--surface-color);
+  background-color: #e45b5b;
   font-size: 0.7rem;
   font-weight: 700;
-  background: #e45b5b;
-  border-radius: 6px;
 }
 
 /* BOOK CONTENT */
@@ -939,7 +666,7 @@
   font-size: 0.8rem;
 }
 
-/* RATING */
+/* BOOK RATING */
 
 .book-rating {
   display: flex;
@@ -961,7 +688,7 @@
   font-weight: 400;
 }
 
-/* PRICE */
+/* BOOK PRICE */
 
 .book-price {
   display: flex;
@@ -983,7 +710,7 @@
   text-decoration: line-through;
 }
 
-/* DETAIL LINK */
+/* BOOK DETAIL LINK */
 
 .book-card-link {
   display: flex;
@@ -991,11 +718,11 @@
   justify-content: space-between;
   margin-top: 16px;
   padding: 11px 13px;
+  border-radius: 8px;
   color: var(--primary-color);
+  background-color: var(--primary-light);
   font-size: 0.8rem;
   font-weight: 700;
-  background: var(--primary-light);
-  border-radius: 8px;
   transition: all 0.25s ease;
 }
 
@@ -1005,59 +732,20 @@
 }
 
 .book-card:hover .book-card-link {
-  color: #fff;
-  background: var(--primary-color);
+  color: var(--surface-color);
+  background-color: var(--primary-color);
 }
 
 .book-card:hover .book-card-link span {
   transform: translateX(4px);
 }
 
-/* RESPONSIVE */
-
-@media (max-width: 575.98px) {
-  .book-card-image {
-    height: 190px;
-    padding: 16px;
-  }
-
-  .book-card-content {
-    padding: 12px;
-  }
-
-  .book-title {
-    font-size: 0.85rem;
-  }
-
-  .book-author {
-    font-size: 0.72rem;
-  }
-
-  .book-rating {
-    gap: 4px;
-    font-size: 0.75rem;
-  }
-
-  .book-reviews {
-    font-size: 0.65rem;
-  }
-
-  .current-price {
-    font-size: 0.85rem;
-  }
-
-  .book-card-link {
-    padding: 9px 10px;
-    font-size: 0.72rem;
-  }
-}
-
-/* =========================
+/* ========================================
    BEST SELLER SECTION
-========================= */
+======================================== */
 
 .bestseller-section {
-  padding: 40px 0;
+  padding: 60px 0;
   background-color: var(--surface-color);
 }
 
@@ -1099,8 +787,8 @@
 .bestseller-view-all {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
   flex-shrink: 0;
+  gap: 8px;
   margin-bottom: 5px;
   color: var(--primary-color);
   font-size: 0.9rem;
@@ -1113,34 +801,550 @@
   color: var(--primary-hover);
 }
 
-/* RESPONSIVE BEST SELLER */
+/* ========================================
+   NEW ARRIVAL SECTION
+======================================== */
+
+.new-arrival-section {
+  padding: 60px 0;
+  background-color: var(--background-color);
+}
+
+/* NEW ARRIVAL HEADING */
+
+.new-arrival-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.new-arrival-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.new-arrival-heading h2 {
+  margin-bottom: 12px;
+  color: var(--text-color);
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.new-arrival-heading p {
+  max-width: 600px;
+  margin-bottom: 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.new-arrival-view-all {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: var(--primary-color);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.new-arrival-view-all:hover {
+  color: var(--primary-hover);
+}
+
+/* ========================================
+   PROMO BANNER SECTION
+======================================== */
+
+.promo-banner-section {
+  padding: 60px 0;
+  background-color: var(--surface-color);
+}
+
+.promo-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  min-height: 280px;
+  padding: 45px 60px;
+  overflow: hidden;
+  border-radius: 18px;
+  color: var(--surface-color);
+  background: linear-gradient(
+    120deg,
+    var(--primary-color),
+    var(--primary-hover)
+  );
+}
+
+.promo-banner-content {
+  position: relative;
+  z-index: 2;
+  max-width: 570px;
+}
+
+.promo-banner-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: var(--accent-color);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.promo-banner-content h2 {
+  margin-bottom: 14px;
+  font-family: "Poppins", sans-serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.promo-banner-content p {
+  max-width: 480px;
+  margin-bottom: 24px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.promo-banner-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: var(--primary-color);
+  background-color: var(--surface-color);
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.promo-banner-button:hover {
+  color: var(--primary-hover);
+  background-color: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+/* PROMO ILLUSTRATION */
+
+.promo-banner-illustration {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 220px;
+  height: 220px;
+  margin-right: 35px;
+}
+
+.promo-banner-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 35px;
+  color: var(--accent-color);
+  background-color: rgba(255, 255, 255, 0.12);
+  font-size: 5rem;
+}
+
+.promo-decoration {
+  position: absolute;
+  display: block;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+}
+
+.promo-decoration-one {
+  width: 210px;
+  height: 210px;
+}
+
+.promo-decoration-two {
+  width: 170px;
+  height: 170px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+/* LARGE TABLET AND SMALL DESKTOP */
+
+@media (max-width: 1199.98px) {
+  .hero-book-left {
+    left: 0;
+  }
+
+  .hero-book-right {
+    right: 0;
+  }
+
+  .hero-floating-card {
+    right: -5px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 60px 0 75px;
+  }
+
+  .hero-content {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .hero-actions,
+  .hero-highlights {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    min-height: 440px;
+  }
+
+  .hero-book-left {
+    left: 10%;
+  }
+
+  .hero-book-right {
+    right: 10%;
+  }
+
+  .hero-floating-card {
+    right: 8%;
+  }
+
+  .hero-quality-badge {
+    left: 8%;
+  }
+}
 
 @media (max-width: 767.98px) {
-  .bestseller-section {
+  .hero-section {
+    padding: 50px 0 65px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .hero-circle-back {
+    width: 310px;
+    height: 310px;
+  }
+
+  .hero-circle-front {
+    width: 240px;
+    height: 240px;
+  }
+
+  .hero-book-main {
+    width: 170px;
+    height: 240px;
+  }
+
+  .hero-book-left,
+  .hero-book-right {
+    width: 120px;
+    height: 170px;
+  }
+
+  .hero-floating-card {
+    right: 3%;
+    bottom: 8%;
+  }
+
+  .hero-quality-badge {
+    bottom: 9%;
+    left: 3%;
+  }
+
+  .benefits-section {
     padding: 55px 0;
   }
 
-  .bestseller-heading {
+  .category-section,
+  .bestseller-section,
+  .new-arrival-section,
+  .promo-banner-section {
+    padding: 55px 0;
+  }
+
+  .category-heading,
+  .bestseller-heading,
+  .new-arrival-heading {
     align-items: flex-start;
     flex-direction: column;
     gap: 15px;
   }
 
-  .bestseller-heading h2 {
+  .category-heading h2,
+  .bestseller-heading h2,
+  .new-arrival-heading h2 {
     font-size: 1.7rem;
+  }
+
+  .promo-banner {
+    min-height: 250px;
+    padding: 35px;
+  }
+
+  .promo-banner-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .promo-banner-illustration {
+    width: 150px;
+    height: 150px;
+    margin-right: 0;
+  }
+
+  .promo-banner-icon {
+    width: 110px;
+    height: 110px;
+    font-size: 3.8rem;
+  }
+
+  .promo-decoration-one {
+    width: 150px;
+    height: 150px;
+  }
+
+  .promo-decoration-two {
+    width: 125px;
+    height: 125px;
   }
 }
 
+/* MOBILE */
+
 @media (max-width: 575.98px) {
-  .bestseller-section {
+  .hero-section {
+    padding: 40px 0 55px;
+  }
+
+  .hero-badge {
+    font-size: 0.7rem;
+    letter-spacing: 0.8px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero-description {
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    width: 100%;
+  }
+
+  .hero-highlights {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-highlight-divider {
+    display: none;
+  }
+
+  .hero-visual {
+    min-height: 330px;
+  }
+
+  .hero-circle-back {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-circle-front {
+    width: 200px;
+    height: 200px;
+  }
+
+  .hero-book-main {
+    width: 135px;
+    height: 195px;
+  }
+
+  .hero-book-left,
+  .hero-book-right {
+    width: 95px;
+    height: 140px;
+  }
+
+  .hero-floating-card {
+    right: 0;
+    bottom: 3%;
+    gap: 8px;
+    padding: 9px 11px;
+  }
+
+  .hero-floating-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+
+  .hero-floating-card strong {
+    font-size: 0.7rem;
+  }
+
+  .hero-floating-card span {
+    font-size: 0.65rem;
+  }
+
+  .hero-quality-badge {
+    bottom: 4%;
+    left: 0;
+    padding: 7px 9px;
+    font-size: 0.7rem;
+  }
+
+  .hero-decoration-star {
+    top: 8%;
+    right: 5%;
+  }
+
+  .hero-decoration-sparkle {
+    bottom: 12%;
+    left: 5%;
+  }
+
+  .benefits-section,
+  .category-section,
+  .bestseller-section,
+  .new-arrival-section,
+  .promo-banner-section {
     padding: 45px 0;
   }
 
-  .bestseller-heading {
+  .benefits-heading {
+    margin-bottom: 30px;
+  }
+
+  .benefits-heading h2 {
+    font-size: 1.65rem;
+  }
+
+  .benefit-item {
+    padding: 24px 18px;
+  }
+
+  .category-heading h2,
+  .bestseller-heading h2,
+  .new-arrival-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .category-card {
+    padding: 22px 18px;
+  }
+
+  .book-card-image {
+    height: 190px;
+    padding: 16px;
+  }
+
+  .book-card-content {
+    padding: 12px;
+  }
+
+  .book-title {
+    font-size: 0.85rem;
+  }
+
+  .book-author {
+    font-size: 0.72rem;
+  }
+
+  .book-rating {
+    gap: 4px;
+    font-size: 0.75rem;
+  }
+
+  .book-reviews {
+    font-size: 0.65rem;
+  }
+
+  .current-price {
+    font-size: 0.85rem;
+  }
+
+  .book-card-link {
+    padding: 9px 10px;
+    font-size: 0.72rem;
+  }
+
+  .bestseller-heading,
+  .new-arrival-heading {
     margin-bottom: 24px;
   }
 
-  .bestseller-heading h2 {
+  .promo-banner {
+    min-height: auto;
+    padding: 30px 24px;
+  }
+
+  .promo-banner-content h2 {
     font-size: 1.5rem;
+  }
+
+  .promo-banner-content p {
+    font-size: 0.85rem;
+  }
+
+  .promo-banner-illustration {
+    display: none;
+  }
+
+  .promo-banner-button {
+    padding: 11px 16px;
+    font-size: 0.85rem;
   }
 }
