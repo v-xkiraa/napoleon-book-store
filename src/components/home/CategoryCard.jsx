@@ -17,8 +17,7 @@ function CategoryCard({ category }) {
       <p>{category.description}</p>
 
       <span className="category-link">
-        Jelajahi Kategori
-        <span aria-hidden="true">→</span>
+        Jelajahi Kategori <span aria-hidden="true">→</span>
       </span>
     </Link>
   );

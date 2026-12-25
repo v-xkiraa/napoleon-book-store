@@ -19,11 +19,18 @@ function NewsletterSection() {
     formState: { errors },
   } = useForm();
 
-  const onSubmit = (data) => {
-    console.log("Email newsletter:", data.email);
+  const onSubmit = () => {
     setIsSubmitted(true);
     reset();
   };
+
+  const emailRegister = register("email", {
+    required: "Alamat email wajib diisi.",
+    pattern: {
+      value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+      message: "Masukkan alamat email yang valid.",
+    },
+  });
 
   return (
     <section className="newsletter-section">
@@ -60,13 +67,11 @@ function NewsletterSection() {
                     placeholder="Masukkan alamat email Anda..."
                     aria-label="Alamat email"
                     aria-invalid={Boolean(errors.email)}
-                    {...register("email", {
-                      required: "Alamat email wajib diisi.",
-                      pattern: {
-                        value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-                        message: "Masukkan alamat email yang valid.",
-                      },
-                    })}
+                    {...emailRegister}
+                    onChange={(event) => {
+                      emailRegister.onChange(event);
+                      setIsSubmitted(false);
+                    }}
                   />
                 </div>
 
@@ -76,17 +81,15 @@ function NewsletterSection() {
                 </button>
               </div>
 
-              {errors.email && (
+              {errors.email ? (
                 <small className="newsletter-error">
                   {errors.email.message}
                 </small>
-              )}
-
-              {isSubmitted && (
+              ) : isSubmitted ? (
                 <small className="newsletter-success">
                   Terima kasih! Email berhasil divalidasi.
                 </small>
-              )}
+              ) : null}
             </form>
 
             <div className="newsletter-benefits">

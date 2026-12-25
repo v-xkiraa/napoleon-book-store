@@ -1,42 +1,8 @@
 import { Link } from "react-router";
-
-import {
-  FaBookOpen,
-  FaBrain,
-  FaChartLine,
-  FaGraduationCap,
-} from "react-icons/fa6";
-
+import { categories } from "../../data/categories";
 import CategoryCard from "./CategoryCard";
 
 function CategorySection() {
-  const categories = [
-    {
-      slug: "fiction",
-      icon: FaBookOpen,
-      title: "Fiksi",
-      description: "Jelajahi cerita menarik dan dunia imajinasi.",
-    },
-    {
-      slug: "self-development",
-      icon: FaBrain,
-      title: "Pengembangan Diri",
-      description: "Temukan inspirasi untuk terus berkembang.",
-    },
-    {
-      slug: "business",
-      icon: FaChartLine,
-      title: "Bisnis & Keuangan",
-      description: "Perluas wawasan tentang bisnis dan finansial.",
-    },
-    {
-      slug: "education",
-      icon: FaGraduationCap,
-      title: "Pendidikan",
-      description: "Dukung proses belajar dengan bacaan berkualitas.",
-    },
-  ];
-
   return (
     <section className="category-section">
       <div className="container">
