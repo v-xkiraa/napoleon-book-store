@@ -328,7 +328,7 @@
 
 .benefits-section {
   position: relative;
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--background-color);
 }
 
@@ -404,7 +404,7 @@
 ======================================== */
 
 .category-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--surface-color);
 }
 
@@ -745,7 +745,7 @@
 ======================================== */
 
 .bestseller-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--surface-color);
 }
 
@@ -806,7 +806,7 @@
 ======================================== */
 
 .new-arrival-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--background-color);
 }
 
@@ -867,7 +867,7 @@
 ======================================== */
 
 .promo-banner-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--surface-color);
 }
 
@@ -1354,7 +1354,7 @@
 ======================================== */
 
 .bundle-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--surface-color);
 }
 
@@ -1724,7 +1724,7 @@
 ======================================== */
 
 .newsletter-section {
-  padding: 60px 0;
+  padding: 48px 0;
   background-color: var(--background-color);
 }
 
@@ -2365,5 +2365,138 @@
 
   .newsletter-decoration-two {
     right: 3%;
+  }
+}
+
+/* ========================================
+  RESPONSIVE LAYOUT
+======================================== */
+
+/* TABLET AND SMALL LAPTOP */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 48px 0 56px;
+  }
+
+  .benefits-section,
+  .category-section,
+  .bestseller-section,
+  .new-arrival-section,
+  .promo-banner-section,
+  .bundle-section,
+  .newsletter-section {
+    padding: 40px 0;
+  }
+
+  .benefits-heading {
+    margin-bottom: 34px;
+  }
+
+  .category-heading,
+  .bestseller-heading,
+  .new-arrival-heading,
+  .bundle-heading {
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .category-heading h2,
+  .bestseller-heading h2,
+  .new-arrival-heading h2,
+  .bundle-heading h2 {
+    font-size: 1.85rem;
+  }
+
+  .newsletter-wrapper {
+    min-height: auto;
+  }
+}
+
+/* MOBILE AND SMALL TABLET */
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding: 40px 0 48px;
+  }
+
+  .benefits-section,
+  .category-section,
+  .bestseller-section,
+  .new-arrival-section,
+  .promo-banner-section,
+  .bundle-section,
+  .newsletter-section {
+    padding: 34px 0;
+  }
+
+  .benefits-heading {
+    margin-bottom: 28px;
+  }
+
+  .category-heading,
+  .bestseller-heading,
+  .new-arrival-heading,
+  .bundle-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .category-heading h2,
+  .bestseller-heading h2,
+  .new-arrival-heading h2,
+  .bundle-heading h2 {
+    font-size: 1.65rem;
+  }
+
+  .category-heading p,
+  .bestseller-heading p,
+  .new-arrival-heading p,
+  .bundle-heading p {
+    font-size: 0.9rem;
+  }
+
+  .newsletter-wrapper {
+    padding: 32px 26px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 575.98px) {
+  .hero-section {
+    padding: 34px 0 40px;
+  }
+
+  .benefits-section,
+  .category-section,
+  .bestseller-section,
+  .new-arrival-section,
+  .promo-banner-section,
+  .bundle-section,
+  .newsletter-section {
+    padding: 30px 0;
+  }
+
+  .benefits-heading {
+    margin-bottom: 24px;
+  }
+
+  .benefits-heading h2,
+  .category-heading h2,
+  .bestseller-heading h2,
+  .new-arrival-heading h2,
+  .bundle-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .category-heading,
+  .bestseller-heading,
+  .new-arrival-heading,
+  .bundle-heading {
+    margin-bottom: 22px;
+  }
+
+  .newsletter-wrapper {
+    padding: 28px 20px;
   }
 }

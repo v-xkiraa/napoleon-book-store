@@ -3,6 +3,12 @@ import { categories } from "../../data/categories";
 import CategoryCard from "./CategoryCard";
 
 function CategorySection() {
+  const featuredCategories = categories.filter((category) =>
+    ["fiction", "self-development", "business-finance", "technology"].includes(
+      category.slug,
+    ),
+  );
+
   return (
     <section className="category-section">
       <div className="container">
@@ -24,7 +30,7 @@ function CategorySection() {
         </div>
 
         <div className="row g-4">
-          {categories.map((category) => (
+          {featuredCategories.map((category) => (
             <div className="col-12 col-sm-6 col-lg-3" key={category.slug}>
               <CategoryCard category={category} />
             </div>
