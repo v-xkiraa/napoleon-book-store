@@ -799,3 +799,81 @@
     font-size: 12px;
   }
 }
+
+/* ========================================
+   INTRO ANIMATION
+======================================== */
+
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-color);
+}
+
+.intro-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* LOGO ICON */
+
+.intro-content .logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  color: var(--primary-color);
+  background-color: #ffffff;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+/* LOGO TEXT */
+
+.intro-content .logo-text {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.intro-content .logo-text small {
+  margin-top: 5px;
+  color: var(--primary-light);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 575.98px) {
+  .intro-content {
+    gap: 10px;
+  }
+
+  .intro-content .logo-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 1.7rem;
+  }
+
+  .intro-content .logo-text {
+    font-size: 1.5rem;
+  }
+
+  .intro-content .logo-text small {
+    font-size: 0.55rem;
+  }
+}
