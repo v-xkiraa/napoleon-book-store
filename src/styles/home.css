@@ -749,7 +749,9 @@
   background-color: var(--surface-color);
 }
 
-/* BEST SELLER HEADING */
+/* ========================================
+   BEST SELLER HEADING
+======================================== */
 
 .bestseller-heading {
   display: flex;
@@ -784,6 +786,8 @@
   line-height: 1.7;
 }
 
+/* VIEW ALL */
+
 .bestseller-view-all {
   display: inline-flex;
   align-items: center;
@@ -799,6 +803,118 @@
 
 .bestseller-view-all:hover {
   color: var(--primary-hover);
+}
+
+/* ========================================
+   BEST SELLER SWIPER
+======================================== */
+
+.bestseller-slider-wrapper {
+  position: relative;
+}
+
+.bestseller-swiper {
+  padding: 5px 5px 60px;
+}
+
+.bestseller-swiper .swiper-slide {
+  display: flex;
+  height: auto;
+}
+
+.bestseller-swiper .book-card {
+  width: 100%;
+}
+
+/* ========================================
+   CUSTOM SWIPER NAVIGATION
+======================================== */
+
+.bestseller-nav {
+  position: absolute;
+  top: 42%;
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 45px;
+  height: 45px;
+  padding: 0;
+
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+
+  color: var(--primary-color);
+  background-color: var(--surface-color);
+
+  box-shadow: 0 3px 12px rgba(31, 41, 55, 0.12);
+
+  opacity: 0;
+  visibility: hidden;
+  cursor: pointer;
+
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* BUTTON POSITION */
+
+.bestseller-prev {
+  left: -22px;
+}
+
+.bestseller-next {
+  right: -22px;
+}
+
+/* ICON */
+
+.bestseller-nav svg {
+  font-size: 14px;
+}
+
+/* BUTTON HOVER */
+
+.bestseller-nav:hover {
+  color: #ffffff;
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: scale(1.08);
+}
+
+/* SHOW BUTTON ON HOVER */
+
+.bestseller-slider-wrapper:hover .bestseller-nav {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ========================================
+   SWIPER PAGINATION
+======================================== */
+
+.bestseller-swiper .swiper-pagination {
+  bottom: 10px;
+}
+
+.bestseller-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary-color);
+  opacity: 0.3;
+  transition: all 0.2s ease;
+}
+
+.bestseller-swiper .swiper-pagination-bullet-active {
+  width: 22px;
+  border-radius: 10px;
+  opacity: 1;
 }
 
 /* ========================================
@@ -845,6 +961,8 @@
   line-height: 1.7;
 }
 
+/* VIEW ALL */
+
 .new-arrival-view-all {
   display: inline-flex;
   align-items: center;
@@ -860,6 +978,111 @@
 
 .new-arrival-view-all:hover {
   color: var(--primary-hover);
+}
+
+/* ========================================
+   NEW ARRIVAL SWIPER
+======================================== */
+
+.new-arrival-slider-wrapper {
+  position: relative;
+}
+
+.new-arrival-swiper {
+  padding: 5px 5px 60px;
+}
+
+.new-arrival-swiper .swiper-slide {
+  display: flex;
+  height: auto;
+}
+
+.new-arrival-swiper .book-card {
+  width: 100%;
+}
+
+/* ========================================
+   CUSTOM SWIPER NAVIGATION
+======================================== */
+
+.new-arrival-nav {
+  position: absolute;
+  top: 42%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  color: var(--primary-color);
+  background-color: var(--surface-color);
+  box-shadow: 0 3px 12px rgba(31, 41, 55, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* BUTTON POSITION */
+
+.new-arrival-prev {
+  left: -22px;
+}
+
+.new-arrival-next {
+  right: -22px;
+}
+
+/* ICON */
+
+.new-arrival-nav svg {
+  font-size: 14px;
+}
+
+/* BUTTON HOVER */
+
+.new-arrival-nav:hover {
+  color: #ffffff;
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  transform: scale(1.08);
+}
+
+/* SHOW BUTTON ON HOVER */
+
+.new-arrival-slider-wrapper:hover .new-arrival-nav {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ========================================
+   SWIPER PAGINATION
+======================================== */
+
+.new-arrival-swiper .swiper-pagination {
+  bottom: 10px;
+}
+
+.new-arrival-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary-color);
+  opacity: 0.3;
+  transition: all 0.2s ease;
+}
+
+.new-arrival-swiper .swiper-pagination-bullet-active {
+  width: 22px;
+  border-radius: 10px;
+  opacity: 1;
 }
 
 /* ========================================
@@ -1150,6 +1373,62 @@
   .promo-decoration-two {
     width: 125px;
     height: 125px;
+  }
+
+  /* BEST SELLER SECTION */
+  .bestseller-section {
+    padding: 55px 0;
+  }
+
+  .bestseller-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .bestseller-heading h2 {
+    font-size: 1.7rem;
+  }
+
+  .bestseller-nav {
+    width: 36px;
+    height: 36px;
+  }
+
+  .bestseller-prev {
+    left: -12px;
+  }
+
+  .bestseller-next {
+    right: -12px;
+  }
+
+  /* NEW ARRIVAL SECTION */
+  .new-arrival-section {
+    padding: 55px 0;
+  }
+
+  .new-arrival-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .new-arrival-heading h2 {
+    font-size: 1.7rem;
+  }
+
+  .new-arrival-nav {
+    width: 36px;
+    height: 36px;
+  }
+
+  .new-arrival-prev {
+    left: -12px;
+  }
+
+  .new-arrival-next {
+    right: -12px;
   }
 }
 
@@ -2498,5 +2777,57 @@
 
   .newsletter-wrapper {
     padding: 28px 20px;
+  }
+
+  /* BEST SELLER SECTION */
+  .bestseller-section {
+    padding: 45px 0;
+  }
+
+  .bestseller-heading {
+    margin-bottom: 24px;
+  }
+
+  .bestseller-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .bestseller-heading p {
+    font-size: 0.85rem;
+  }
+
+  .bestseller-swiper {
+    padding-right: 2px;
+    padding-left: 2px;
+  }
+
+  .bestseller-nav {
+    display: none;
+  }
+
+  /* NEW ARRIVAL SECTION */
+  .new-arrival-section {
+    padding: 45px 0;
+  }
+
+  .new-arrival-heading {
+    margin-bottom: 24px;
+  }
+
+  .new-arrival-heading h2 {
+    font-size: 1.5rem;
+  }
+
+  .new-arrival-heading p {
+    font-size: 0.85rem;
+  }
+
+  .new-arrival-swiper {
+    padding-right: 2px;
+    padding-left: 2px;
+  }
+
+  .new-arrival-nav {
+    display: none;
   }
 }

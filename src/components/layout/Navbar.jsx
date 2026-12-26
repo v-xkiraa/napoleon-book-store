@@ -49,7 +49,7 @@ function Navbar() {
           <form className="navbar-search" onSubmit={(e) => e.preventDefault()}>
             <input
               type="search"
-              placeholder="Cari judul buku, penulis, atau ISBN..."
+              placeholder="Cari judul buku atau penulis..."
               aria-label="Cari buku"
             />
 
