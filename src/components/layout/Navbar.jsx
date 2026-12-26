@@ -7,15 +7,28 @@ import {
   FaSearch,
   FaBars,
   FaTimes,
+  FaChevronDown,
+  FaChevronUp,
+  FaTh,
 } from "react-icons/fa";
+
+import { categories } from "../../data/categories";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [categoryOpen, setCategoryOpen] = useState(false);
 
   const getNavClass = ({ isActive }) =>
     isActive ? "nav-link active" : "nav-link";
 
-  const closeMenu = () => setMenuOpen(false);
+  const closeMenu = () => {
+    setMenuOpen(false);
+    setCategoryOpen(false);
+  };
+
+  const toggleCategory = () => {
+    setCategoryOpen((prev) => !prev);
+  };
 
   return (
     <header className="site-navbar">
@@ -23,7 +36,7 @@ function Navbar() {
       <div className="navbar-top">
         <div className="navbar-container">
           {/* LOGO */}
-          <Link to="/" className="navbar-logo">
+          <Link to="/" className="navbar-logo" onClick={closeMenu}>
             <span className="logo-icon">N</span>
 
             <span className="logo-text">
@@ -47,12 +60,16 @@ function Navbar() {
 
           {/* ACTIONS */}
           <div className="navbar-actions">
-            <Link to="/wishlist" className="action-item">
+            <Link to="/favorite" className="action-item" onClick={closeMenu}>
               <FaHeart />
               <span>Favorit</span>
             </Link>
 
-            <Link to="/cart" className="action-item cart-action">
+            <Link
+              to="/cart"
+              className="action-item cart-action"
+              onClick={closeMenu}
+            >
               <span className="cart-icon-wrapper">
                 <FaShoppingBag />
                 <span className="cart-count">0</span>
@@ -60,20 +77,23 @@ function Navbar() {
               <span>Keranjang</span>
             </Link>
 
-            <button
-              type="button"
+            <Link
+              to="/account"
               className="action-item account-action"
-              aria-label="Akun"
+              onClick={closeMenu}
             >
               <FaUser />
               <span>Akun</span>
-            </button>
+            </Link>
 
             {/* MOBILE MENU BUTTON */}
             <button
               type="button"
               className="menu-toggle"
-              onClick={() => setMenuOpen(!menuOpen)}
+              onClick={() => {
+                setMenuOpen((prev) => !prev);
+                setCategoryOpen(false);
+              }}
               aria-label={menuOpen ? "Tutup menu" : "Buka menu"}
               aria-expanded={menuOpen}
               aria-controls="primary-navigation"
@@ -99,24 +119,63 @@ function Navbar() {
               Semua Buku
             </NavLink>
 
-            <NavLink
-              to="/categories"
-              className={getNavClass}
-              onClick={closeMenu}
-            >
-              Kategori
-            </NavLink>
+            {/* CATEGORY DROPDOWN */}
+            <div className="nav-dropdown">
+              <button
+                type="button"
+                className={`nav-link category-trigger ${
+                  categoryOpen ? "active" : ""
+                }`}
+                onClick={toggleCategory}
+                aria-expanded={categoryOpen}
+                aria-controls="category-dropdown"
+              >
+                Kategori
+                {categoryOpen ? <FaChevronUp /> : <FaChevronDown />}
+              </button>
+
+              {categoryOpen && (
+                <div id="category-dropdown" className="category-dropdown">
+                  <Link
+                    to="/categories"
+                    className="category-dropdown-item view-all-category"
+                    onClick={closeMenu}
+                  >
+                    <FaTh />
+                    <span>Lihat Semua Kategori</span>
+                  </Link>
+
+                  {categories.map((category) => {
+                    const Icon = category.icon;
+
+                    return (
+                      <NavLink
+                        key={category.id}
+                        to={`/categories?category=${category.slug}`}
+                        className="category-dropdown-item"
+                        onClick={closeMenu}
+                      >
+                        <Icon />
+                        <span>{category.title}</span>
+                      </NavLink>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
 
             <NavLink to="/bundles" className={getNavClass} onClick={closeMenu}>
               Paket Buku
             </NavLink>
 
             <NavLink
-              to="/best-sellers"
-              className={getNavClass}
+              to="/promo"
+              className={({ isActive }) =>
+                `nav-link promo-link ${isActive ? "active" : ""}`
+              }
               onClick={closeMenu}
             >
-              Terlaris
+              Promo
             </NavLink>
           </div>
         </div>
