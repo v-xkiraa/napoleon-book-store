@@ -29,23 +29,32 @@ function IntroAnimation() {
           <div className="intro-content">
             <motion.span
               className="logo-icon"
-              initial={{ opacity: 0, scale: 0.7 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.7, ease: "easeOut" }}
+              initial={{ opacity: 0, scale: 0.7, rotate: -10 }}
+              animate={{ opacity: 1, scale: 1, rotate: 0 }}
+              transition={{ duration: 0.8, ease: "easeOut" }}
             >
               N
             </motion.span>
 
-            <motion.span
-              className="logo-text"
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.4 }}
+            <motion.div
+              className="intro-brand"
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
             >
-              Napoleon
-              <small>BOOK STORE</small>
-            </motion.span>
+              <span className="logo-text">Napoleon</span>
+              <span className="intro-subtitle">BOOK STORE</span>
+            </motion.div>
           </div>
+
+          <motion.p
+            className="intro-tagline"
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.7 }}
+          >
+            Temukan koleksi buku favoritmu!
+          </motion.p>
         </motion.div>
       )}
     </AnimatePresence>

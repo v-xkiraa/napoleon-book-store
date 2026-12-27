@@ -800,80 +800,141 @@
   }
 }
 
-/* ========================================
-   INTRO ANIMATION
-======================================== */
-
+/* INTRO ANIMATION */
 .intro-overlay {
   position: fixed;
   inset: 0;
   z-index: 9999;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  background-color: var(--primary-color);
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(77, 145, 218, 0.35),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #102d50, #174b7e 55%, #0d2948);
 }
 
+/* Decorative Background */
+.intro-overlay::before,
+.intro-overlay::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.intro-overlay::before {
+  width: 400px;
+  height: 400px;
+  top: -180px;
+  left: -120px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.intro-overlay::after {
+  width: 500px;
+  height: 500px;
+  right: -200px;
+  bottom: -250px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Logo */
 .intro-content {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 20px;
+  position: relative;
+  z-index: 1;
 }
-
-/* LOGO ICON */
 
 .intro-content .logo-icon {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 58px;
-  height: 58px;
+
+  width: 76px;
+  height: 76px;
+
   color: var(--primary-color);
-  background-color: #ffffff;
-  border-radius: 10px;
+  background: #ffffff;
+  border-radius: 16px;
+
   font-family: "Poppins", sans-serif;
-  font-size: 2rem;
+  font-size: 2.8rem;
   font-weight: 800;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
 }
 
-/* LOGO TEXT */
-
-.intro-content .logo-text {
+.intro-brand {
   display: flex;
   flex-direction: column;
+  gap: 3px;
+}
+
+.intro-content .logo-text {
   color: #ffffff;
   font-family: "Poppins", sans-serif;
-  font-size: 1.8rem;
+  font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.1;
+  letter-spacing: -1px;
 }
 
-.intro-content .logo-text small {
-  margin-top: 5px;
-  color: var(--primary-light);
-  font-size: 0.65rem;
+.intro-subtitle {
+  color: #c5ddf5;
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 2px;
+  letter-spacing: 4px;
 }
 
-/* RESPONSIVE */
+/* Tagline */
+.intro-tagline {
+  position: relative;
+  z-index: 1;
 
+  margin-top: 28px;
+  color: #dceeff;
+
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Responsive */
 @media (max-width: 575.98px) {
   .intro-content {
-    gap: 10px;
+    gap: 14px;
   }
 
   .intro-content .logo-icon {
-    width: 48px;
-    height: 48px;
-    font-size: 1.7rem;
+    width: 58px;
+    height: 58px;
+    border-radius: 12px;
+    font-size: 2.1rem;
   }
 
   .intro-content .logo-text {
-    font-size: 1.5rem;
+    font-size: 1.9rem;
   }
 
-  .intro-content .logo-text small {
-    font-size: 0.55rem;
+  .intro-subtitle {
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+  }
+
+  .intro-tagline {
+    margin-top: 22px;
+    font-size: 0.85rem;
   }
 }
