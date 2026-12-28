@@ -1,6 +1,6 @@
 import { Link } from "react-router";
 import { books } from "../../data/books";
-import { FaBookOpen, FaArrowRight } from "react-icons/fa6";
+import { FaBookOpen, FaArrowRight, FaCartShopping } from "react-icons/fa6";
 
 function BundleCard({ bundle }) {
   const bundleBooks = bundle.bookIds
@@ -59,10 +59,17 @@ function BundleCard({ bundle }) {
           )}
         </div>
 
-        <Link to={`/bundles/${bundle.slug}`} className="bundle-card-button">
-          Lihat Detail
-          <FaArrowRight />
-        </Link>
+        <div className="bundle-card-actions">
+          <button type="button" className="bundle-card-cart-button">
+            <FaCartShopping />
+            Tambah ke Keranjang
+          </button>
+
+          <Link to={`/bundles/${bundle.slug}`} className="bundle-card-button">
+            Lihat Detail
+            <FaArrowRight />
+          </Link>
+        </div>
       </div>
     </article>
   );
