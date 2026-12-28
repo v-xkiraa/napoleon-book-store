@@ -7,6 +7,7 @@ export const bundles = [
       "Tingkatkan produktivitas dan kembangkan potensi diri melalui tiga buku pilihan.",
     bookIds: [6, 7, 8],
     price: 300000,
+    category: "Self-Development",
     showOnHome: true,
   },
   {
@@ -17,6 +18,7 @@ export const bundles = [
       "Pelajari cara mengelola keuangan dan membangun pola pikir finansial yang lebih baik.",
     bookIds: [11, 12],
     price: 210000,
+    category: "Business & Finance",
     showOnHome: true,
   },
   {
@@ -27,6 +29,7 @@ export const bundles = [
       "Nikmati berbagai kisah menarik dengan cerita yang penuh petualangan, emosi, dan makna kehidupan.",
     bookIds: [1, 2, 3, 4, 5],
     price: 350000,
+    category: "Fiction",
     showOnHome: false,
   },
   {
@@ -37,6 +40,7 @@ export const bundles = [
       "Kembangkan pola pikir, kebiasaan positif, dan kemampuan diri untuk mencapai potensi terbaik.",
     bookIds: [6, 7, 9, 10, 19],
     price: 400000,
+    category: "Self-Development",
     showOnHome: false,
   },
   {
@@ -47,6 +51,7 @@ export const bundles = [
       "Pelajari dunia bisnis, investasi, dan strategi membangun masa depan finansial.",
     bookIds: [11, 12, 13, 14, 15],
     price: 450000,
+    category: "Business & Finance",
     showOnHome: false,
   },
   {
@@ -57,6 +62,95 @@ export const bundles = [
       "Perluas wawasan melalui buku-buku pilihan tentang sejarah, sains, dan proses belajar.",
     bookIds: [16, 17, 18, 20],
     price: 350000,
+    category: "Education",
+    showOnHome: false,
+  },
+  {
+    id: 7,
+    slug: "psychology-collection",
+    title: "Psychology Collection",
+    description:
+      "Pahami perilaku, kebiasaan, dan cara berpikir manusia melalui buku-buku psikologi pilihan.",
+    bookIds: [21, 22, 23, 24, 25],
+    price: 525000,
+    category: "Psychology",
+    showOnHome: false,
+  },
+  {
+    id: 8,
+    slug: "history-discovery",
+    title: "History Discovery",
+    description:
+      "Jelajahi perjalanan peradaban manusia dan berbagai peristiwa penting dalam sejarah dunia.",
+    bookIds: [26, 27, 28, 29, 30],
+    price: 575000,
+    category: "History",
+    showOnHome: false,
+  },
+  {
+    id: 9,
+    slug: "science-explorer",
+    title: "Science Explorer",
+    description:
+      "Temukan berbagai pengetahuan ilmiah tentang alam semesta, kehidupan, dan dunia di sekitar kita.",
+    bookIds: [31, 32, 33, 34, 35],
+    price: 545000,
+    category: "Science",
+    showOnHome: false,
+  },
+  {
+    id: 10,
+    slug: "technology-mastery",
+    title: "Technology Mastery",
+    description:
+      "Pelajari pemrograman, algoritma, dan pengembangan teknologi melalui buku-buku pilihan.",
+    bookIds: [36, 37, 38, 39, 40],
+    price: 780000,
+    category: "Technology",
+    showOnHome: false,
+  },
+  {
+    id: 11,
+    slug: "productivity-essentials",
+    title: "Productivity Essentials",
+    description:
+      "Bangun kebiasaan produktif dan tingkatkan fokus untuk mencapai hasil yang lebih baik.",
+    bookIds: [6, 8, 10, 22],
+    price: 370000,
+    category: "Self-Development",
+    showOnHome: false,
+  },
+  {
+    id: 12,
+    slug: "critical-thinking",
+    title: "Critical Thinking Collection",
+    description:
+      "Asah kemampuan berpikir kritis dan perluas sudut pandang melalui berbagai bidang ilmu.",
+    bookIds: [18, 23, 27, 31],
+    price: 435000,
+    category: "Mixed",
+    showOnHome: false,
+  },
+  {
+    id: 13,
+    slug: "future-innovators",
+    title: "Future Innovators",
+    description:
+      "Kenali pemikiran inovatif dan teknologi modern untuk memahami perkembangan dunia masa depan.",
+    bookIds: [14, 36, 37, 39, 40],
+    price: 680000,
+    category: "Mixed",
+    showOnHome: false,
+  },
+  {
+    id: 14,
+    slug: "learning-knowledge",
+    title: "Learning & Knowledge",
+    description:
+      "Tingkatkan kemampuan belajar dan temukan strategi untuk memahami berbagai pengetahuan baru.",
+    bookIds: [16, 17, 19, 20],
+    price: 380000,
+    category: "Education",
     showOnHome: false,
   },
 ];
