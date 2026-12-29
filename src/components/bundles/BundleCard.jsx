@@ -60,15 +60,19 @@ function BundleCard({ bundle }) {
         </div>
 
         <div className="bundle-card-actions">
-          <button type="button" className="bundle-card-cart-button">
-            <FaCartShopping />
-            Tambah ke Keranjang
-          </button>
-
           <Link to={`/bundles/${bundle.slug}`} className="bundle-card-button">
             Lihat Detail
             <FaArrowRight />
           </Link>
+
+          <button
+            type="button"
+            className="bundle-card-cart-button"
+            aria-label="Tambah ke keranjang"
+            title="Tambah ke keranjang"
+          >
+            <FaCartShopping />
+          </button>
         </div>
       </div>
     </article>

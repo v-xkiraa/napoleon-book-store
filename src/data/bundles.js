@@ -9,6 +9,11 @@ export const bundles = [
     price: 300000,
     category: "Self-Development",
     showOnHome: true,
+    highlights: [
+      "Membangun kebiasaan positif",
+      "Mengembangkan pola pikir yang lebih baik",
+      "Meningkatkan fokus dan produktivitas",
+    ],
   },
   {
     id: 2,
@@ -20,6 +25,11 @@ export const bundles = [
     price: 210000,
     category: "Business & Finance",
     showOnHome: true,
+    highlights: [
+      "Memahami cara mengelola keuangan",
+      "Membangun pola pikir finansial",
+      "Mengenal prinsip dasar pengelolaan kekayaan",
+    ],
   },
   {
     id: 3,
@@ -31,6 +41,11 @@ export const bundles = [
     price: 350000,
     category: "Fiction",
     showOnHome: false,
+    highlights: [
+      "Menikmati beragam cerita fiksi",
+      "Menjelajahi dunia dan karakter yang berbeda",
+      "Mendapatkan pengalaman membaca yang menghibur",
+    ],
   },
   {
     id: 4,
@@ -42,6 +57,11 @@ export const bundles = [
     price: 400000,
     category: "Self-Development",
     showOnHome: false,
+    highlights: [
+      "Mengenali dan mengembangkan potensi diri",
+      "Membangun kebiasaan yang lebih baik",
+      "Meningkatkan kualitas dan kemampuan diri",
+    ],
   },
   {
     id: 5,
@@ -53,6 +73,11 @@ export const bundles = [
     price: 450000,
     category: "Business & Finance",
     showOnHome: false,
+    highlights: [
+      "Memahami dasar-dasar bisnis",
+      "Mengenal konsep dan strategi investasi",
+      "Mengembangkan wawasan finansial",
+    ],
   },
   {
     id: 6,
@@ -64,6 +89,11 @@ export const bundles = [
     price: 350000,
     category: "Education",
     showOnHome: false,
+    highlights: [
+      "Memperluas wawasan dan pengetahuan",
+      "Mengembangkan kemampuan belajar",
+      "Mengenal berbagai bidang ilmu",
+    ],
   },
   {
     id: 7,
@@ -75,6 +105,11 @@ export const bundles = [
     price: 525000,
     category: "Psychology",
     showOnHome: false,
+    highlights: [
+      "Memahami perilaku manusia",
+      "Mengenali proses berpikir dan emosi",
+      "Memperluas wawasan tentang psikologi",
+    ],
   },
   {
     id: 8,
@@ -86,6 +121,11 @@ export const bundles = [
     price: 575000,
     category: "History",
     showOnHome: false,
+    highlights: [
+      "Mengenal peradaban manusia",
+      "Memahami peristiwa penting dalam sejarah",
+      "Menjelajahi perjalanan dunia dari masa ke masa",
+    ],
   },
   {
     id: 9,
@@ -97,6 +137,11 @@ export const bundles = [
     price: 545000,
     category: "Science",
     showOnHome: false,
+    highlights: [
+      "Mengenal konsep dasar ilmu pengetahuan",
+      "Memahami alam semesta dan kehidupan",
+      "Mengembangkan rasa ingin tahu ilmiah",
+    ],
   },
   {
     id: 10,
@@ -108,6 +153,11 @@ export const bundles = [
     price: 780000,
     category: "Technology",
     showOnHome: false,
+    highlights: [
+      "Memahami konsep pemrograman",
+      "Mengenal algoritma dan struktur kode",
+      "Mengembangkan wawasan teknologi",
+    ],
   },
   {
     id: 11,
@@ -119,6 +169,11 @@ export const bundles = [
     price: 370000,
     category: "Self-Development",
     showOnHome: false,
+    highlights: [
+      "Membangun rutinitas produktif",
+      "Meningkatkan fokus dan konsentrasi",
+      "Mengelola waktu dan prioritas",
+    ],
   },
   {
     id: 12,
@@ -130,6 +185,11 @@ export const bundles = [
     price: 435000,
     category: "Mixed",
     showOnHome: false,
+    highlights: [
+      "Mengembangkan kemampuan berpikir kritis",
+      "Melatih analisis dan pemecahan masalah",
+      "Melihat persoalan dari berbagai sudut pandang",
+    ],
   },
   {
     id: 13,
@@ -141,6 +201,11 @@ export const bundles = [
     price: 680000,
     category: "Mixed",
     showOnHome: false,
+    highlights: [
+      "Mengenal perkembangan teknologi modern",
+      "Memahami inovasi dan penerapannya",
+      "Memperluas wawasan tentang masa depan",
+    ],
   },
   {
     id: 14,
@@ -152,5 +217,10 @@ export const bundles = [
     price: 380000,
     category: "Education",
     showOnHome: false,
+    highlights: [
+      "Mengembangkan strategi belajar",
+      "Meningkatkan pemahaman terhadap informasi",
+      "Membangun kebiasaan belajar yang efektif",
+    ],
   },
 ];
