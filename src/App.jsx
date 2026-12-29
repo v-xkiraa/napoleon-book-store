@@ -8,6 +8,7 @@ import Cart from "./pages/Cart";
 // import BestSellers from "./pages/BestSellers";
 // import NewArrivals from "./pages/NewArrivals";
 import Bundles from "./pages/Bundles";
+import Promo from "./pages/Promo";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         {/* <Route path="/best-sellers" element={<BestSellers />} />
         <Route path="/new-arrivals" element={<NewArrivals />} /> */}
         <Route path="/bundles" element={<Bundles />} />
+        <Route path="/promo" element={<Promo />} />
       </Route>
     </Routes>
   );
