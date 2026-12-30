@@ -1,6 +1,7 @@
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, A11y } from "swiper/modules";
 import { useSwiper } from "swiper/react";
+import { motion } from "motion/react";
 
 import {
   FaChevronLeft,
@@ -143,7 +144,7 @@ function PromoHero() {
       description:
         "Setiap buku menyimpan cerita dan pengetahuan baru. Temukan bacaan yang sesuai dengan minatmu dan mulai petualangan membaca berikutnya bersama Napoleon.",
       icon: <FaBookOpen />,
-      label: "Selalu ada cerita untuk ditemukan",
+      label: "Temukan bacaan favoritmu",
       books: [
         {
           title: "Bumi",
@@ -184,23 +185,41 @@ function PromoHero() {
             {slides.map((slide) => (
               <SwiperSlide key={slide.id}>
                 <div className={`promo-slide promo-slide-${slide.theme}`}>
-                  <div className="promo-slide-content">
+                  <motion.div
+                    className="promo-slide-content"
+                    initial={{ opacity: 0, x: -45 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{
+                      duration: 0.8,
+                      ease: "easeOut",
+                      delay: 0.15,
+                    }}
+                  >
                     <div className="promo-slide-badge">
                       {slide.icon}
                       <span>{slide.type}</span>
                     </div>
 
                     <h1>{slide.title}</h1>
-
                     <p>{slide.description}</p>
 
                     <div className="promo-slide-bottom">
                       <span className="promo-slide-line" />
                       <span>NAPOLEON BOOK STORE</span>
                     </div>
-                  </div>
+                  </motion.div>
 
-                  <PromoBookVisual books={slide.books} label={slide.label} />
+                  <motion.div
+                    initial={{ opacity: 0, x: 45, scale: 0.92 }}
+                    animate={{ opacity: 1, x: 0, scale: 1 }}
+                    transition={{
+                      duration: 0.9,
+                      ease: "easeOut",
+                      delay: 0.35,
+                    }}
+                  >
+                    <PromoBookVisual books={slide.books} label={slide.label} />
+                  </motion.div>
                 </div>
               </SwiperSlide>
             ))}

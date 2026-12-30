@@ -29,6 +29,12 @@ function BundleCard({ bundle }) {
             <img src={book.cover} alt={book.title} />
           </div>
         ))}
+
+        {bundleBooks.length > 4 && (
+          <div className="bundle-card-cover-more">
+            +{bundleBooks.length - 4}
+          </div>
+        )}
       </div>
 
       <div className="bundle-card-content">
