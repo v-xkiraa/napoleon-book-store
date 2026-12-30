@@ -1,0 +1,514 @@
+:root {
+  --info-blue: #2463a6;
+  --info-dark: #172b43;
+  --info-muted: #64748b;
+  --info-pale: #eef5fc;
+  --info-white: #ffffff;
+}
+
+.info-page {
+  color: var(--info-dark);
+  background: var(--info-white);
+  font-family: Inter, sans-serif;
+}
+
+.info-container {
+  width: min(1120px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.info-hero {
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background-position: center;
+  background-size: cover;
+}
+
+.about-hero-new {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(14, 42, 72, .94),
+      rgba(14, 42, 72, .55)
+    ),
+    url("/images/account/hero-book.jpg");
+}
+
+.story-hero-new {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(14, 42, 72, .94),
+      rgba(14, 42, 72, .55)
+    ),
+    url("/images/account/hero-book.jpg");
+}
+
+.contact-hero-new {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(14, 42, 72, .94),
+      rgba(14, 42, 72, .65)
+    ),
+    url("/images/account/hubungi.jpg");
+}
+
+.info-hero-content {
+  max-width: 700px;
+  padding: 75px 0;
+}
+
+.info-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #dceeff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.info-hero h1 {
+  margin: 0 0 20px;
+  color: white;
+  font-family: Poppins, sans-serif;
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.info-hero h1 span {
+  display: block;
+  color: #b9dcff;
+}
+
+.info-hero p {
+  max-width: 550px;
+  margin-bottom: 28px;
+  color: #e4edf7;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Tombol */
+.info-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  background: var(--info-blue);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .25s ease;
+  cursor: pointer;
+}
+
+.info-button:hover {
+  transform: translateY(-3px);
+  background: #174b83;
+  color: white;
+}
+
+/*SECTION UMUM*/
+
+.info-section {
+  padding: 85px 0;
+}
+
+.info-soft-section {
+  background: var(--info-pale);
+}
+
+.info-two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.info-photo {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: center;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.info-copy {
+  max-width: 500px;
+}
+
+.info-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--info-blue);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.info-copy h2,
+.contact-information h2 {
+  margin: 0 0 20px;
+  color: var(--info-dark);
+  font-family: Poppins, sans-serif;
+  font-size: clamp(27px, 3vw, 36px);
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.info-copy h2 span,
+.contact-information h2 span {
+  color: var(--info-blue);
+}
+
+.info-copy p {
+  margin-bottom: 15px;
+  color: var(--info-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.info-text-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--info-blue);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.info-text-link:hover {
+  text-decoration: underline;
+}
+
+/*ABOUT*/
+
+.info-section-heading {
+  max-width: 650px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.info-section-heading h2 {
+  margin-bottom: 12px;
+  font-family: Poppins, sans-serif;
+  font-size: 32px;
+  font-weight: 750;
+}
+
+.info-section-heading p {
+  color: var(--info-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.info-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.info-card {
+  padding: 30px 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: white;
+  transition: .25s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(23, 43, 67, .09);
+}
+
+.info-card-icon {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--info-blue);
+  background: var(--info-pale);
+}
+
+.info-card h3 {
+  margin-bottom: 10px;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.info-card p {
+  margin: 0;
+  color: var(--info-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/*OUR STORY*/
+
+.story-content {
+  max-width: 760px;
+  text-align: center;
+}
+
+.story-symbol {
+  display: grid;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 22px;
+  place-items: center;
+  border-radius: 18px;
+  color: var(--info-blue);
+  background: white;
+}
+
+.story-content h2 {
+  margin: 0 auto 22px;
+  font-family: Poppins, sans-serif;
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.story-content h2 span {
+  display: block;
+  color: var(--info-blue);
+}
+
+.story-content p {
+  margin-bottom: 15px;
+  color: var(--info-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/*CONTACT*/
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: start;
+  gap: 65px;
+}
+
+.contact-description {
+  margin-bottom: 30px;
+  color: var(--info-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.contact-detail-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--info-blue);
+  background: var(--info-pale);
+}
+
+.contact-detail h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.contact-detail p {
+  margin: 0;
+  color: var(--info-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Form kontak */
+.contact-form-card-new {
+  padding: 35px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 12px 35px rgba(23, 43, 67, .06);
+}
+
+.contact-form-card-new h2 {
+  margin-bottom: 10px;
+  font-family: Poppins, sans-serif;
+  font-size: 25px;
+  font-weight: 750;
+}
+
+.contact-form-card-new > p {
+  margin-bottom: 25px;
+  color: var(--info-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.contact-field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+  color: var(--info-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce5ef;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfcfe;
+  color: var(--info-dark);
+  font-family: inherit;
+  font-size: 13px;
+  transition: .2s ease;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  border-color: var(--info-blue);
+  box-shadow: 0 0 0 3px rgba(36, 99, 166, .1);
+}
+
+.contact-field textarea {
+  resize: vertical;
+}
+
+.contact-field small {
+  color: #c43d4b;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.contact-submit {
+  width: 100%;
+}
+
+.contact-submit:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.info-cta {
+  padding: 75px 0;
+  background:
+    linear-gradient(
+      120deg,
+      rgba(18, 48, 79, .96),
+      rgba(36, 99, 166, .9)
+    ),
+    url("/images/account/hero-book.jpg") center / cover;
+  color: white;
+  text-align: center;
+}
+
+.info-cta h2 {
+  max-width: 700px;
+  margin: 0 auto 15px;
+  color: white;
+  font-family: Poppins, sans-serif;
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 750;
+}
+
+.info-cta p {
+  margin-bottom: 25px;
+  color: #e4edf7;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.light-button {
+  background: white;
+  color: var(--info-dark);
+}
+
+.light-button:hover {
+  background: #eaf3ff;
+  color: var(--info-dark);
+}
+
+@media (max-width: 800px) {
+
+  .info-two-column,
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .info-card-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .info-photo {
+    height: 320px;
+  }
+
+  .info-section {
+    padding: 60px 0;
+  }
+
+}
+
+@media (max-width: 520px) {
+
+  .info-container {
+    width: calc(100% - 32px);
+  }
+
+  .info-hero {
+    min-height: 380px;
+  }
+
+  .info-hero-content {
+    padding: 55px 0;
+  }
+
+  .info-hero h1 {
+    font-size: 34px;
+  }
+
+  .info-hero p {
+    font-size: 13px;
+  }
+
+  .info-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-photo {
+    height: 260px;
+  }
+
+  .contact-form-card-new {
+    padding: 23px 18px;
+  }
+
+  .info-section-heading h2 {
+    font-size: 27px;
+  }
+
+}
